@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
@@ -38,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
