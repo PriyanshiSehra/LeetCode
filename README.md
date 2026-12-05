@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
@@ -22,9 +24,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
 ## Hash Table
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+## String
+|  |
+| ------- |
+| [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
