@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PriyanshiSehra/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0079-word-search) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
 ## Depth-First Search
 |  |
@@ -49,8 +50,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Binary Search
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/PriyanshiSehra/LeetCode/tree/master/0074-search-a-2d-matrix) |
+## Stack
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
