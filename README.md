@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiSehra/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0704-binary-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/PriyanshiSehra/LeetCode/tree/master/0739-daily-temperatures) |
 ## Depth-First Search
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/PriyanshiSehra/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0704-binary-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0704-binary-search) |
 ## Stack
 |  |
 | ------- |
