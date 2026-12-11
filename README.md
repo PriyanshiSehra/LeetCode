@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiSehra/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/PriyanshiSehra/LeetCode/tree/master/0200-number-of-islands) |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiSehra/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/PriyanshiSehra/LeetCode/tree/master/0739-daily-temperatures) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/PriyanshiSehra/LeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiSehra/LeetCode/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
@@ -56,10 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/PriyanshiSehra/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/PriyanshiSehra/LeetCode/tree/master/0704-binary-search) |
 ## Stack
 |  |
@@ -83,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/PriyanshiSehra/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
