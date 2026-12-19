@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/PriyanshiSehra/LeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/PriyanshiSehra/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0202-happy-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/PriyanshiSehra/LeetCode/tree/master/0496-next-greater-element-i) |
 ## String
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/PriyanshiSehra/LeetCode/tree/master/0048-rotate-image) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshiSehra/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -103,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/PriyanshiSehra/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
